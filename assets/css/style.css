@@ -784,6 +784,41 @@ mobile menu
     z-index: -1;
 }
 
+.principal-partner-caption {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.principal-partner-caption h3 {
+    margin: 0;
+    color: #282e3f;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.principal-partner-caption span {
+    display: block;
+    margin-top: 4px;
+    color: #8a7952;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+@media (max-width: 767px) {
+    .principal-partner-caption {
+        margin-top: 14px;
+    }
+
+    .principal-partner-caption h3 {
+        font-size: 20px;
+    }
+
+    .principal-partner-caption span {
+        font-size: 14px;
+    }
+}
+
 .overlay {
     position: relative;
 }
@@ -1456,9 +1491,9 @@ mobile menu
 
 .expert-content {
     position: relative;
-    margin-top: -40px;
+    margin-top: 0;
     background: #f5f5f5;
-    transform: translateY(40px);
+    transform: translateY(0);
     transition: all .3s;
 }
 
@@ -3426,59 +3461,4 @@ pealoader css
     }
 
 } 
-
-.welcome-voice-toggle {
-    position: fixed;
-    left: 20px;
-    bottom: 20px;
-    z-index: 9998;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 44px;
-    height: 44px;
-    padding: 0;
-    border: 0;
-    border-radius: 50%;
-    background: #c0b596;
-    color: #fff;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, .22);
-    cursor: pointer;
-    transition: background-color .2s ease, transform .2s ease;
-}
-
-.welcome-voice-toggle:hover,
-.welcome-voice-toggle:focus {
-    background: #a99c77;
-    color: #fff;
-    transform: translateY(-2px);
-}
-
-.welcome-voice-toggle:focus-visible {
-    outline: 2px solid #151a30;
-    outline-offset: 3px;
-}
-
-.welcome-voice-toggle:disabled {
-    cursor: not-allowed;
-    opacity: .65;
-}
-
-.welcome-voice-toggle i {
-    font-size: 18px;
-    line-height: 1;
-}
-
-@media (max-width: 575px) {
-    .welcome-voice-toggle {
-        left: 14px;
-        bottom: 16px;
-        width: 40px;
-        height: 40px;
-    }
-}
-
-
-
-
 

@@ -1639,3 +1639,195 @@
           margin-bottom: 20px;
       }
   }
+
+  @media (max-width: 991px) {
+      .slicknav_nav {
+          max-height: calc(100vh - 90px);
+          overflow-y: auto;
+      }
+
+      .slicknav_nav a {
+          min-height: 44px;
+          padding-top: 12px;
+          padding-bottom: 12px;
+      }
+
+      .contact-page-area .contact-map {
+          width: 100%;
+      }
+  }
+
+  @media (min-width: 992px) and (max-width: 1197px) {
+      .expert-active .owl-nav button {
+          left: 0;
+      }
+
+      .expert-active .owl-nav button.owl-next {
+          right: 0;
+          left: auto;
+      }
+
+      .case-stadies-details-area .col-lg-4 > .row {
+          margin-right: 0;
+          margin-left: 0;
+      }
+  }
+
+  @media (max-width: 767px) {
+      .container {
+          max-width: 100%;
+      }
+
+      [class*="col-"] {
+          min-width: 0;
+      }
+
+      .hero.hero-slider-wrapper.hero-style-2,
+      .hero.hero-slider-wrapper.hero-style-2 .slide {
+          height: 480px;
+      }
+
+      .hero.hero-slider-wrapper.hero-style-2 .slide {
+          background-position: center center !important;
+          background-size: cover !important;
+      }
+
+      .hero.hero-slider-wrapper.hero-style-2 .slide .container {
+          width: 100%;
+          padding-right: 15px;
+          padding-left: 15px;
+      }
+
+      .hero-style-2 .slide-caption {
+          width: 100%;
+          max-width: 100%;
+          padding-right: 12px;
+          padding-left: 12px;
+      }
+
+      .hero-style-2 .slide-caption h2 {
+          font-size: 32px;
+          line-height: 1.2;
+      }
+
+      .hero-style-2 .slide-caption p {
+          font-size: 16px;
+          line-height: 1.5;
+      }
+
+      .hero-style-2 .slide-caption .btns a,
+      .btn-style a,
+      .theme-btn-s3 {
+          min-height: 44px;
+      }
+
+      .section-title h2 {
+          line-height: 1.25;
+      }
+
+      .contact-area form,
+      .contact-area-s2 form {
+          margin-right: 0;
+          margin-left: 0;
+      }
+
+      .contact-area form .half-col,
+      .contact-area-s2 form .half-col {
+          width: 100%;
+          float: none;
+      }
+
+      .contact-area form div,
+      .contact-area-s2 form div {
+          padding-right: 0;
+          padding-left: 0;
+      }
+
+      .contact-area form input,
+      .contact-area-s2 form input,
+      .contact-area form textarea,
+      .contact-area-s2 form textarea,
+      .contact-area-s2 form select {
+          box-sizing: border-box;
+          width: 100%;
+          max-width: 100%;
+      }
+
+      .contact-area .submit-btn-wrapper,
+      .contact-area-s2 .submit-btn-wrapper {
+          padding-left: 0;
+      }
+
+      .contact-page-area .contact-map {
+          height: 320px;
+      }
+
+      .contact-page-area .contact-map iframe {
+          display: block;
+      }
+
+      .footer-area,
+      .footer-area p,
+      .footer-area li {
+          overflow-wrap: anywhere;
+      }
+
+      .blog-left-bar,
+      .blog-right-bar,
+      .practice-section,
+      .contact-page-item {
+          min-width: 0;
+          overflow-wrap: anywhere;
+      }
+
+      .blog-left-bar img,
+      .blog-right-bar img,
+      .practice-section img,
+      .Attorneys-area img {
+          max-width: 100%;
+          height: auto;
+      }
+
+      .blog-left-bar table,
+      .blog-right-bar table {
+          display: block;
+          width: 100%;
+          overflow-x: auto;
+      }
+
+      .blog-left-bar .comments-area .comment-main-area {
+          min-width: 0;
+      }
+
+      .blog-left-bar .more-posts > div {
+          min-width: 0;
+      }
+
+      .footer-top [class*="col-"] {
+          margin-bottom: 24px;
+      }
+
+      .footer-top [class*="col-"]:last-child {
+          margin-bottom: 0;
+      }
+  }
+
+  @media (max-width: 420px) {
+      .hero.hero-slider-wrapper.hero-style-2,
+      .hero.hero-slider-wrapper.hero-style-2 .slide {
+          height: 440px;
+      }
+
+      .hero-style-2 .slide-caption h2 {
+          font-size: 27px;
+      }
+
+      .breadcumb-wrap h2 {
+          font-size: 34px;
+          line-height: 1.2;
+      }
+
+      .contact-page-area .contact-map {
+          height: 280px;
+      }
+  }

@@ -45,7 +45,7 @@
         if ($(".hero-slider").length) {
             $(".hero-slider").slick({
                 autoplay: true,
-                autoplaySpeed: 2000,
+                autoplaySpeed: 5000,
                 pauseOnHover: true,
                 arrows: true,
                 prevArrow: '<button type="button" class="slick-prev">Previous</button>',
@@ -56,89 +56,6 @@
             });
         }
     }
-
-    function welcomeVoice() {
-        var speech = window.speechSynthesis;
-        var supported = speech && typeof speech.speak === "function" &&
-            typeof window.SpeechSynthesisUtterance === "function";
-        var playedKey = "mosbrainWelcomeSpoken";
-        var mutedKey = "mosbrainWelcomeMuted";
-        var hasPlayed = sessionStorage.getItem(playedKey) === "true";
-        var isMuted = sessionStorage.getItem(mutedKey) === "true";
-        var button = $('<button type="button" class="welcome-voice-toggle" aria-pressed="false"></button>');
-
-        button.append('<i class="fa fa-volume-up" aria-hidden="true"></i>');
-        $("body").append(button);
-
-        function updateButton() {
-            var label = isMuted ? "Unmute welcome voice" : "Mute welcome voice";
-            button.attr({
-                "aria-label": label,
-                "title": label,
-                "aria-pressed": isMuted ? "true" : "false"
-            });
-            button.find("i").removeClass("fa-volume-up fa-volume-off")
-                .addClass(isMuted ? "fa-volume-off" : "fa-volume-up");
-        }
-
-        function speakWelcome() {
-            if (!supported || isMuted || hasPlayed) {
-                return;
-            }
-
-            hasPlayed = true;
-            sessionStorage.setItem(playedKey, "true");
-
-            var utterance = new window.SpeechSynthesisUtterance(
-                "Welcome to Moses Akhimien & Co (Mosbrain Chambers). We fight for your justice like a friend. Feel free to reach out to us today."
-            );
-            var voices = speech.getVoices ? speech.getVoices() : [];
-
-            utterance.lang = "en-NG";
-            utterance.rate = 0.92;
-            utterance.pitch = 1;
-            utterance.volume = 0.7;
-
-            for (var i = 0; i < voices.length; i++) {
-                if (/^en-NG/i.test(voices[i].lang)) {
-                    utterance.voice = voices[i];
-                    break;
-                }
-            }
-
-            speech.speak(utterance);
-        }
-
-        button.on("click", function() {
-            isMuted = !isMuted;
-            sessionStorage.setItem(mutedKey, isMuted ? "true" : "false");
-
-            if (supported) {
-                if (isMuted) {
-                    speech.pause();
-                } else {
-                    speech.resume();
-                    speakWelcome();
-                }
-            }
-
-            updateButton();
-        });
-
-        updateButton();
-
-        if (!supported) {
-            button.prop("disabled", true).attr("aria-label", "Welcome voice is not supported in this browser");
-            return;
-        }
-
-        speakWelcome();
-    }
-
-    $(document).ready(function() {
-        welcomeVoice();
-    });
-
 
     /*================================
     3. Variable Initialize
